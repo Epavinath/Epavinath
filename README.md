@@ -33,11 +33,6 @@ I'm a cybersecurity professional with 5+ years of experience in the security dom
 - 🎓 B.E. Cyber Security / Information Assurance (2021–2025), Paavai Engineering College
 - 🏅 Certified Ethical Hacker (CEH)
 
-## 🚀 Projects
-
-- **[ForHexora](https://github.com/your-username/your-repo)**: short description
-- **Project 2**: short description
-
 ## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/pavinath-e-9897a1269)
